@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyHub | Quiz</title>
+
+    <link rel="stylesheet" href="quiz.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <nav class="navbar">
+
+        <div class="logo">StudyHub</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="planner.html">Planner</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="weather.html">Weather</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- Quiz Section -->
+
+    <section class="quiz-section">
+
+        <div class="quiz-container">
+
+            <h1>Web Development Quiz</h1>
+
+            <p>Test your HTML, CSS and JavaScript knowledge.</p>
+
+            <div id="quiz">
+
+                <h2 id="question">
+                    Question will appear here
+                </h2>
+
+                <div class="options">
+
+                    <button class="option" onclick="checkAnswer(0)" id="op0"></button>
+
+                    <button class="option" onclick="checkAnswer(1)" id="op1"></button>
+
+                    <button class="option" onclick="checkAnswer(2)" id="op2"></button>
+
+                    <button class="option" onclick="checkAnswer(3)" id="op3"></button>
+
+                </div>
+
+                <button class="next-btn" onclick="nextQuestion()">
+                    Next Question
+                </button>
+
+            </div>
+
+            <div id="result" style="display:none;">
+
+                <h2>Quiz Completed 🎉</h2>
+
+                <h3 id="score"></h3>
+
+                <button class="restart-btn" onclick="restartQuiz()">
+                    Restart Quiz
+                </button>
+
+                <button class="weather-btn"
+                        onclick="window.location.href='weather.html'">
+                    Go to Weather
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 StudyHub | Student Productivity Dashboard
+        </p>
+
+    </footer>
+
+    <script src="quiz.js"></script>
+
+</body>
+
+</html>

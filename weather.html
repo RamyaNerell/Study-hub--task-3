@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyHub | Weather</title>
+
+    <link rel="stylesheet" href="weather.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <nav class="navbar">
+
+        <div class="logo">StudyHub</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="planner.html">Planner</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href="weather.html">Weather</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- Weather Section -->
+
+    <section class="weather-section">
+
+        <div class="weather-container">
+
+            <h1>Weather Dashboard</h1>
+
+            <p>Check the current weather of any city.</p>
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="city"
+                    placeholder="Enter City Name">
+
+                <button onclick="getWeather()">
+                    Get Weather
+                </button>
+
+            </div>
+
+            <div class="weather-card">
+
+                <h2 id="cityName">City</h2>
+
+                <h3 id="temperature">🌡 Temperature : -- °C</h3>
+
+                <h3 id="condition">☁ Condition : --</h3>
+
+                <h3 id="humidity">💧 Humidity : -- %</h3>
+
+                <h3 id="wind">🌬 Wind Speed : -- km/h</h3>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 StudyHub | Student Productivity Dashboard
+        </p>
+
+    </footer>
+
+    <script src="weather.js"></script>
+
+</body>
+
+</html>
